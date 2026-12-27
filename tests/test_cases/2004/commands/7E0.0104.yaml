@@ -1,0 +1,19 @@
+command_id: 7E0.0104
+test_cases:
+- expected_values:
+    LOAD_PCT: 23.52941
+  response: 7E80341043C
+- expected_values:
+    LOAD_PCT: 31.76471
+  response: |-
+    7E803410451
+    7E80341057D
+    7E803410B20
+    7E803410F50
+    7E804410C10A9
+    7E804410C108A
+    7E803410D00
+    7E80341057D
+- expected_values:
+    LOAD_PCT: 100
+  response: 7E8034104FF

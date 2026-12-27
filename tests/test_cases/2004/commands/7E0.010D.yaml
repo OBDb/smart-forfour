@@ -1,0 +1,41 @@
+command_id: 7E0.010D
+test_cases:
+- expected_values:
+    VSS: 0
+  response: 7E803410D00
+- expected_values:
+    VSS: 0
+  response: |-
+    7E803410D00
+    7E8064100BE3EB810
+- expected_values:
+    VSS: 5
+  response: |-
+    7E803410D09
+    7E804410C0D7D
+    7E803410D05
+    7E80341057D
+- expected_values:
+    VSS: 29
+  response: |-
+    7E803410D1E
+    7E804410C0F03
+    7E803410D1D
+    7E80341056C
+- expected_values:
+    VSS: 43
+  response: |-
+    7E803410D2C
+    7E804410C19B2
+    7E803410D2B
+    7E803410576
+- expected_values:
+    VSS: 50
+  response: |-
+    7E803410D32
+    7E804410C1EE2
+    7E803410D32
+    7E80341057B
+- expected_values:
+    VSS: 124
+  response: 7E803410D7C

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222002|f=2014-
+test_cases:
+- expected_values:
+    FORFOUR_RPM: 0
+  response: '7E8056220020000'
+- expected_values:
+    FORFOUR_RPM: 1528
+  response: 7E80562200217E0
