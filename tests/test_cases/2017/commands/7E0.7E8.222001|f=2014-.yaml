@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222001|f=2014-
+test_cases:
+- expected_values:
+    FORFOUR_ECT: 77.3
+  response: 7E8056220010DAF
+- expected_values:
+    FORFOUR_ECT: 78.3
+  response: 7E8056220010DB9
+- expected_values:
+    FORFOUR_ECT: 80.8
+  response: 7E8056220010DD2
